@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask and SQLite</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <h1>Build Web App Using Flask and SQLite</h1>
+
+    <p>Welcome {{ current_user.id }}</p>
+
+    <button class="btn" onclick="window.location.href='{{ url_for('join') }}'">
+        Fill form to get updates
+    </button><br/>
+
+    <button class="btn" onclick="window.location.href='{{ url_for('participants') }}'">
+        Check participant list
+    </button><br/><br/>
+
+    <!-- LOGOUT -->
+    <button class="btn btn-danger" onclick="window.location.href='{{ url_for('logout') }}'">
+        Logout
+    </button>
+
+</body>
+</html>
